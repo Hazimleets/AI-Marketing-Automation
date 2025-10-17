@@ -1,0 +1,113 @@
+# =========================
+# 📦 PYTHON / FASTAPI BACKEND
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.log
+
+# Virtual environment
+venv/
+env/
+.mark-venv/
+.mark-venv/*
+mark-venv/
+.mypy_cache/
+.pytest_cache/
+.cache/
+
+# Environment variables
+.env
+.env.*
+*.env
+
+# SQLite / Local DB files
+*.db
+*.sqlite3
+
+# Uploaded media
+uploads/
+media/
+
+# Celery / Redis / Logs
+celerybeat-schedule
+celerybeat.pid
+*.pid
+*.out
+*.err
+*.log
+
+# VSCode / PyCharm configs
+.vscode/
+.idea/
+*.code-workspace
+
+# Byte-compiled / backup
+*.bak
+*.swp
+*.swo
+*.tmp
+*~
+
+# Distribution / packaging
+build/
+dist/
+*.egg
+*.egg-info/
+.eggs/
+
+# =========================
+# ⚙️  NODE / NEXT.JS FRONTEND
+# =========================
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+frontend/.vercel/
+frontend/.eslintcache
+frontend/.env
+frontend/.env.local
+frontend/.env.development
+frontend/.env.production
+frontend/.env.test
+
+# NPM/Yarn logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build artifacts
+frontend/.DS_Store
+frontend/package-lock.json
+frontend/pnpm-lock.yaml
+frontend/yarn.lock
+
+# =========================
+# 🧠 OS / EDITOR JUNK
+# =========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =========================
+# 🧪 TEST / TEMP FILES
+# =========================
+*.coverage
+.coverage
+htmlcov/
+.tox/
+nosetests.xml
+coverage.xml
+*.spec
+
+# =========================
+# 🧱 MISC
+# =========================
+logs/
+tmp/
+temp/
